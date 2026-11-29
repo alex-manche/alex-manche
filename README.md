@@ -1,46 +1,25 @@
-# Hi! 👋
+![Alex Manche · Computational materials chemistry. A local atomic environment and its schematic spectral signature.](assets/materials-profile.svg)
 
-**Computational materials researcher** working on point defects, electronic structure, spectroscopy and energy materials.
+I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and build Python tools to study crystalline and amorphous materials. I’m interested in what happens around a defect. How the neighbouring atoms rearrange, where electrons localise, and which of those changes we can detect in a spectrum?
 
-I am a Research Fellow in the School of Chemistry at the University of Birmingham. My work uses first-principles modelling to understand how defects, dopants, charge localisation and ion migration control the behaviour of functional materials.
+[Website](https://alex-manche.github.io) · [Google Scholar](https://scholar.google.fr/citations?user=y58yrZAAAAAJ&hl=fr) · [ORCID](https://orcid.org/0000-0002-8505-474X) · [Birmingham](https://research.birmingham.ac.uk/en/persons/alexis-manche/) · [LinkedIn](https://www.linkedin.com/in/alexismanche-na-ion-battery/)
 
-### Research focus
+**Keywords** · Defects · Electronic structure · Spectroscopy · Multi-agents · Machine learning (ML) · Artificial intelligence (AI)
 
-- Point defects & defect thermodynamics
-- Charge localisation
-- Ion migration and coupled ion-electron transport
-- Spectroscopy from atomistic models
-- Sodium-ion and lithium-ion battery materials
-- Functional Materials
-- Density Functional Theory
-- Machine learning for atomistic modelling
-- Reproducible scientific software and HPC workflows
+![A gold snake collecting active days on Alex Manche’s GitHub activity calendar.](assets/contribution-snake.svg)
 
-### Current research projects
+## What I’m working on
 
-- **AIforDefects — AI-Accelerated Defect Modelling for Materials Design**  
-  Developing scalable high-throughput workflows for point-defect calculations and contributing to a curated, multi-fidelity defect dataset for training machine-learning surrogate and generative models.
+- **Defects in spectra.** I’m developing **doped-spectra** to compare pristine and defective structures and identify which spectral features change around a dopant. For vibrational spectra, I work with [Phonopy-Spectroscopy](https://github.com/alex-manche/Phonopy-Spectroscopy).
+- **Disorder in amorphous materials.** In **AmorphGen**, I contribute tools for describing an atom’s coordination shells and averaging calculated X-ray absorption spectra over many local environments. [Code](https://github.com/SMTG-Bham/AmorphGen) · [Preprint](https://arxiv.org/abs/2611.29539)
+- **Ion and electron motion.** I study how defects change sodium migration in layered oxide cathodes and how lithium motion in niobium oxides couples to the localisation of an electron on a nearby metal site.
+- **AIforDefects.** I develop workflows for point-defect calculations and help curate results from different levels of theory for training machine-learning models.
 
-- **Defect spectroscopy**  
-  Developing workflows to connect point-defect and dopant calculations with simulated Raman, IR, NMR, X-ray spectroscopies, etc.
+## Selected research
 
-- **Battery materials modelling**  
-  Using first-principles calculations to study defect chemistry, charge localisation, ionic migration and structure–property relationships in sodium-ion and lithium-ion electrode materials.
-
-### Tools
-
-`VASP` · `CRYSTAL` · `CASTEP` · `Python` · `pymatgen` · `doped` · `doped-spectra` · `ShakeNBreak` · `phonopy` · `Git` · `Linux/HPC` · `MACE` · `NequIP/Allegro` · `NEP/GPUMD` · `QET`
-
-### Current software
-
-- [Phonopy-Spectroscopy](https://github.com/alex-manche/Phonopy-Spectroscopy) — vibrational spectroscopy workflows
-- **doped-spectra** — developing defect-to-spectroscopy tooling for analysing how dopants and point defects alter calculated spectra
-- [AmorphGen](https://github.com/SMTG-Bham/AmorphGen) — A Python package for amorphous structure generation by melt-quench simulation and random placement. Contributing spectroscopy analysis, geometric shell descriptors, Gaussian-fit bias checks and ensemble-averaged FEFF spectra (https://doi.org/10.48550/arXiv.2611.29539)
-
-### Find me
-
-[![Website](https://img.shields.io/badge/Website-alex--manche.github.io-181717?style=flat&logo=github&logoColor=white)](https://alex-manche.github.io)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.fr/citations?user=y58yrZAAAAAJ&hl=fr)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8505--474X-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8505-474X)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexismanche-na-ion-battery/)
-[![University of Birmingham](https://img.shields.io/badge/University_of_Birmingham-Profile-1565C0?style=flat)](https://research.birmingham.ac.uk/en/persons/alexis-manche/)
+| Research question | Read the work |
+| --- | --- |
+| How can we connect the range of local environments in an amorphous solid to its X-ray absorption spectrum? | [AmorphGen](https://arxiv.org/abs/2611.29539) · Preprint |
+| What changes in the oxygen redox chemistry of a layered sodium manganese oxide when copper replaces some of the manganese? | [Cu substitution in P3-type sodium manganese oxides](https://research-repository.st-andrews.ac.uk/handle/10023/26201) · *J. Phys. Energy* |
+| Can both iron and the oxalate ion store charge in the same electrode? | [Multielectron redox in K₂Fe(C₂O₄)₂](https://doi.org/10.1021/acs.chemmater.3c00063) · *Chem. Mater.* |
+| What determines whether oxalate participates in redox across a family of cathodes? | [The challenge of polyanion redox in oxalates](https://research-repository.st-andrews.ac.uk/handle/10023/32233) · PhD thesis, St Andrews |

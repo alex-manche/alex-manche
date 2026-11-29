@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="88" viewBox="0 0 960 88" role="img" aria-labelledby="title desc">
+<title id="title">GitHub contribution calendar</title>
+<desc id="desc">Awaiting the first contribution calendar refresh.</desc>
+<rect width="960" height="88" rx="14" fill="#101f25"/>
+<text x="30" y="36" fill="#fff4df" font-family="Georgia,DejaVu Serif,serif" font-size="25">GitHub contributions</text>
+<text x="31" y="63" fill="#a9c1be" font-family="DejaVu Sans Mono,monospace" font-size="13">The animated calendar appears after the first refresh.</text>
+</svg>
