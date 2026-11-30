@@ -1,19 +1,32 @@
-![Alex Manche · Computational materials chemistry. A local atomic environment and its schematic spectral signature.](assets/materials-profile.svg)
+![Alex Manche · Computational materials chemistry. From a defect’s spectral signature in doped-spectra to modelling point defects across materials in AIforDefects.](assets/materials-profile.svg)
 
-I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and build Python tools to study crystalline and amorphous materials. I’m interested in what happens around a defect. How the neighbouring atoms rearrange, where electrons localise, and which of those changes we can detect in a spectrum?
+<p align="center">
+  <a href="https://alex-manche.github.io"><img src="assets/links/website.svg" height="34" alt="Website" /></a>
+  <a href="https://scholar.google.fr/citations?user=y58yrZAAAAAJ&amp;hl=fr"><img src="assets/links/scholar.svg" height="34" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0000-0002-8505-474X"><img src="assets/links/orcid.svg" height="34" alt="ORCID" /></a>
+  <a href="https://research.birmingham.ac.uk/en/persons/alexis-manche/"><img src="assets/links/birmingham.svg" height="34" alt="Birmingham" /></a>
+  <a href="https://www.linkedin.com/in/alexismanche-na-ion-battery/"><img src="assets/links/linkedin.svg" height="34" alt="LinkedIn" /></a>
+</p>
 
-[Website](https://alex-manche.github.io) · [Google Scholar](https://scholar.google.fr/citations?user=y58yrZAAAAAJ&hl=fr) · [ORCID](https://orcid.org/0000-0002-8505-474X) · [Birmingham](https://research.birmingham.ac.uk/en/persons/alexis-manche/) · [LinkedIn](https://www.linkedin.com/in/alexismanche-na-ion-battery/)
+I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and build Python tools to study defects and disorder in solids. I’m interested in where electrons localise, how ions move, and what experiments can tell us about the atomic structures responsible.
 
 **Keywords** · Defects · Electronic structure · Spectroscopy · Multi-agents · Machine learning (ML) · Artificial intelligence (AI)
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-terminal-mobile.svg" />
+  <img src="assets/profile-terminal.svg" width="100%" alt="Alex Manche’s research profile. Point defects, electronic structure and atomistic modelling. Projects include doped-spectra, AIforDefects and AmorphGen." />
+</picture>
 
 ![A gold snake collecting active days on Alex Manche’s GitHub activity calendar.](assets/contribution-snake.svg)
 
 ## What I’m working on
 
-- **Defects in spectra.** I’m developing **doped-spectra** to compare pristine and defective structures and identify which spectral features change around a dopant. For vibrational spectra, I work with [Phonopy-Spectroscopy](https://github.com/alex-manche/Phonopy-Spectroscopy).
+With **doped-spectra**, I compare a pristine crystal with the same crystal containing a defect. Comparing their calculated spectra helps me identify which peaks shift, split or appear when the local bonding changes. For Raman and infrared spectra, I work with [Phonopy-Spectroscopy](https://github.com/alex-manche/Phonopy-Spectroscopy).
+
+That comparison raises a broader question. If I put the same defect in a different host, which changes in its geometry and electronic structure carry over? In **AIforDefects**, I develop workflows to run point-defect calculations across materials and help curate results from different levels of theory. These datasets are designed to train machine-learning models of defect behaviour.
+
 - **Disorder in amorphous materials.** In **AmorphGen**, I contribute tools for describing an atom’s coordination shells and averaging calculated X-ray absorption spectra over many local environments. [Code](https://github.com/SMTG-Bham/AmorphGen) · [Preprint](https://arxiv.org/abs/2611.29539)
 - **Ion and electron motion.** I study how defects change sodium migration in layered oxide cathodes and how lithium motion in niobium oxides couples to the localisation of an electron on a nearby metal site.
-- **AIforDefects.** I develop workflows for point-defect calculations and help curate results from different levels of theory for training machine-learning models.
 
 ## Selected research
 

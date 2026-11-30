@@ -1,70 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="272" viewBox="0 0 960 272" role="img" aria-labelledby="title desc">
 <title id="title">Alex Manche | Computational materials chemistry</title>
-<desc id="desc">A terminal types three research tasks as an atomic network appears, a local site is highlighted, and a schematic spectrum is drawn.</desc>
+<desc id="desc">doped-spectra links a local defect to a spectral signature. The view expands to examples of point defects and the multi-fidelity calculations curated for AIforDefects.</desc>
 <defs>
 <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#a8cfc9" opacity=".24"/></pattern>
 <radialGradient id="teal" cx=".32" cy=".22" r=".85"><stop stop-color="#d6f1d9"/><stop offset=".55" stop-color="#72b19e"/><stop offset="1" stop-color="#387771"/></radialGradient>
 <radialGradient id="gold" cx=".32" cy=".22" r=".85"><stop stop-color="#fff1c7"/><stop offset=".55" stop-color="#f6c77c"/><stop offset="1" stop-color="#cc8d4c"/></radialGradient>
 <clipPath id="clip-handle"><rect class="handle" x="36" y="30" width="99" height="37"/></clipPath>
-<clipPath id="clip-map-sites"><rect class="map-sites" x="168" y="30" width="207" height="37"/></clipPath>
-<clipPath id="clip-find-defects"><rect class="find-defects" x="168" y="30" width="225" height="37"/></clipPath>
-<clipPath id="clip-simulate"><rect class="simulate" x="168" y="30" width="171" height="37"/></clipPath>
+<clipPath id="clip-spectra"><rect class="spectra" x="168" y="30" width="117" height="37"/></clipPath>
+<clipPath id="clip-compare"><rect class="compare" x="168" y="30" width="243" height="37"/></clipPath>
+<clipPath id="clip-dataset"><rect class="dataset" x="168" y="30" width="108" height="37"/></clipPath>
 <clipPath id="clip-spectrum-scan"><rect class="spectrum-scan" x="584" y="142" width="333" height="74"/></clipPath>
 </defs>
 <style>
-@keyframes handle { 0% { transform:translateX(-99px); } 0.75% { transform:translateX(-99px); animation-timing-function:steps(11,end); } 6.75% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
-@keyframes prompt { 0% { opacity:0; } 6.625% { opacity:0; } 7.75% { opacity:1; } 100% { opacity:1; } }
-@keyframes map-sites { 0% { transform:translateX(-207px); } 8.4375% { transform:translateX(-207px); animation-timing-function:steps(23,end); } 17.8125% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
-@keyframes map-sites-visible { 0% { opacity:0; } 8.3125% { opacity:0; } 8.4375% { opacity:1; } 34.0625% { opacity:1; } 34.8125% { opacity:0; } 100% { opacity:0; } }
-@keyframes map-sites-cursor { 0% { transform:translateX(0px); } 8.4375% { transform:translateX(0px); animation-timing-function:steps(23,end); } 17.8125% { transform:translateX(207px); } 100% { transform:translateX(207px); } }
-@keyframes find-defects { 0% { transform:translateX(-225px); } 35.625% { transform:translateX(-225px); animation-timing-function:steps(25,end); } 45.3125% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
-@keyframes find-defects-visible { 0% { opacity:0; } 35.5% { opacity:0; } 35.625% { opacity:1; } 60.9375% { opacity:1; } 61.6875% { opacity:0; } 100% { opacity:0; } }
-@keyframes find-defects-cursor { 0% { transform:translateX(0px); } 35.625% { transform:translateX(0px); animation-timing-function:steps(25,end); } 45.3125% { transform:translateX(225px); } 100% { transform:translateX(225px); } }
-@keyframes simulate { 0% { transform:translateX(-171px); } 62.5% { transform:translateX(-171px); animation-timing-function:steps(19,end); } 71.25% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
-@keyframes simulate-visible { 0% { opacity:0; } 62.375% { opacity:0; } 62.5% { opacity:1; } 97.75% { opacity:1; } 98.5% { opacity:0; } 100% { opacity:0; } }
-@keyframes simulate-cursor { 0% { transform:translateX(0px); } 62.5% { transform:translateX(0px); animation-timing-function:steps(19,end); } 71.25% { transform:translateX(171px); } 100% { transform:translateX(171px); } }
-@keyframes caret { 0% { opacity:0.9; animation-timing-function:steps(1,end); } 3.125% { opacity:0.15; animation-timing-function:steps(1,end); } 6.25% { opacity:0.9; animation-timing-function:steps(1,end); } 9.375% { opacity:0.15; animation-timing-function:steps(1,end); } 12.5% { opacity:0.9; animation-timing-function:steps(1,end); } 15.625% { opacity:0.15; animation-timing-function:steps(1,end); } 18.75% { opacity:0.9; animation-timing-function:steps(1,end); } 21.875% { opacity:0.15; animation-timing-function:steps(1,end); } 25% { opacity:0.9; animation-timing-function:steps(1,end); } 28.125% { opacity:0.15; animation-timing-function:steps(1,end); } 31.25% { opacity:0.9; animation-timing-function:steps(1,end); } 34.375% { opacity:0.15; animation-timing-function:steps(1,end); } 37.5% { opacity:0.9; animation-timing-function:steps(1,end); } 40.625% { opacity:0.15; animation-timing-function:steps(1,end); } 43.75% { opacity:0.9; animation-timing-function:steps(1,end); } 46.875% { opacity:0.15; animation-timing-function:steps(1,end); } 50% { opacity:0.9; animation-timing-function:steps(1,end); } 53.125% { opacity:0.15; animation-timing-function:steps(1,end); } 56.25% { opacity:0.9; animation-timing-function:steps(1,end); } 59.375% { opacity:0.15; animation-timing-function:steps(1,end); } 62.5% { opacity:0.9; animation-timing-function:steps(1,end); } 65.625% { opacity:0.15; animation-timing-function:steps(1,end); } 68.75% { opacity:0.9; animation-timing-function:steps(1,end); } 71.875% { opacity:0.15; animation-timing-function:steps(1,end); } 75% { opacity:0.9; animation-timing-function:steps(1,end); } 78.125% { opacity:0.15; animation-timing-function:steps(1,end); } 81.25% { opacity:0.9; animation-timing-function:steps(1,end); } 84.375% { opacity:0.15; animation-timing-function:steps(1,end); } 87.5% { opacity:0.9; animation-timing-function:steps(1,end); } 90.625% { opacity:0.15; animation-timing-function:steps(1,end); } 93.75% { opacity:0.9; animation-timing-function:steps(1,end); } 96.875% { opacity:0.15; animation-timing-function:steps(1,end); } 100% { opacity:0.9; } }
-@keyframes network { 0% { opacity:0.15; } 10.3125% { opacity:0.15; } 20.625% { opacity:1; } 97.5% { opacity:1; } 100% { opacity:0.15; } }
-@keyframes bonds { 0% { opacity:0.12; } 12.5% { opacity:0.12; } 24.0625% { opacity:1; } 97.5% { opacity:1; } 100% { opacity:0.12; } }
-@keyframes local-site { 0% { opacity:0.12; } 37.5% { opacity:0.12; } 46.5625% { opacity:1; } 97.5% { opacity:1; } 100% { opacity:0.12; } }
-@keyframes site-ring { 0% { opacity:0; } 40% { opacity:0; } 45% { opacity:0.8; } 48.125% { opacity:0.25; } 51.25% { opacity:0.75; } 57.1875% { opacity:0.32; } 97.5% { opacity:0.32; } 100% { opacity:0; } }
-@keyframes label { 0% { opacity:0; } 42.1875% { opacity:0; } 47.8125% { opacity:1; } 97.5% { opacity:1; } 100% { opacity:0; } }
-@keyframes spectrum-scan { 0% { transform:translateX(-333px); } 65.3125% { transform:translateX(-333px); } 80.3125% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
-@keyframes spectrum { 0% { opacity:0.08; } 65.3125% { opacity:0.08; } 68.75% { opacity:1; } 97.5% { opacity:1; } 100% { opacity:0.08; } }
+@keyframes handle { 0% { transform:translateX(-99px); } 0.5% { transform:translateX(-99px); animation-timing-function:steps(11,end); } 5% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
+@keyframes prompt { 0% { opacity:0; } 5% { opacity:0; } 6% { opacity:1; } 100% { opacity:1; } }
+@keyframes spectra { 0% { transform:translateX(-117px); } 6% { transform:translateX(-117px); animation-timing-function:steps(13,end); } 10.75% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
+@keyframes spectra-visible { 0% { opacity:0; } 5.9% { opacity:0; } 6% { opacity:1; } 34.5% { opacity:1; } 35.1% { opacity:0; } 100% { opacity:0; } }
+@keyframes spectra-cursor { 0% { transform:translateX(0px); } 6% { transform:translateX(0px); animation-timing-function:steps(13,end); } 10.75% { transform:translateX(117px); } 100% { transform:translateX(117px); } }
+@keyframes compare { 0% { transform:translateX(-243px); } 35.6% { transform:translateX(-243px); animation-timing-function:steps(27,end); } 44.5% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
+@keyframes compare-visible { 0% { opacity:0; } 35.5% { opacity:0; } 35.6% { opacity:1; } 55.75% { opacity:1; } 56.35% { opacity:0; } 100% { opacity:0; } }
+@keyframes compare-cursor { 0% { transform:translateX(0px); } 35.6% { transform:translateX(0px); animation-timing-function:steps(27,end); } 44.5% { transform:translateX(243px); } 100% { transform:translateX(243px); } }
+@keyframes dataset { 0% { transform:translateX(-108px); } 57.1% { transform:translateX(-108px); animation-timing-function:steps(12,end); } 62.25% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
+@keyframes dataset-visible { 0% { opacity:0; } 57% { opacity:0; } 57.1% { opacity:1; } 98.3% { opacity:1; } 98.9% { opacity:0; } 100% { opacity:0; } }
+@keyframes dataset-cursor { 0% { transform:translateX(0px); } 57.1% { transform:translateX(0px); animation-timing-function:steps(12,end); } 62.25% { transform:translateX(108px); } 100% { transform:translateX(108px); } }
+@keyframes caret { 0% { opacity:0.9; animation-timing-function:steps(1,end); } 2.5% { opacity:0.15; animation-timing-function:steps(1,end); } 5% { opacity:0.9; animation-timing-function:steps(1,end); } 7.5% { opacity:0.15; animation-timing-function:steps(1,end); } 10% { opacity:0.9; animation-timing-function:steps(1,end); } 12.5% { opacity:0.15; animation-timing-function:steps(1,end); } 15% { opacity:0.9; animation-timing-function:steps(1,end); } 17.5% { opacity:0.15; animation-timing-function:steps(1,end); } 20% { opacity:0.9; animation-timing-function:steps(1,end); } 22.5% { opacity:0.15; animation-timing-function:steps(1,end); } 25% { opacity:0.9; animation-timing-function:steps(1,end); } 27.5% { opacity:0.15; animation-timing-function:steps(1,end); } 30% { opacity:0.9; animation-timing-function:steps(1,end); } 32.5% { opacity:0.15; animation-timing-function:steps(1,end); } 35% { opacity:0.9; animation-timing-function:steps(1,end); } 37.5% { opacity:0.15; animation-timing-function:steps(1,end); } 40% { opacity:0.9; animation-timing-function:steps(1,end); } 42.5% { opacity:0.15; animation-timing-function:steps(1,end); } 45% { opacity:0.9; animation-timing-function:steps(1,end); } 47.5% { opacity:0.15; animation-timing-function:steps(1,end); } 50% { opacity:0.9; animation-timing-function:steps(1,end); } 52.5% { opacity:0.15; animation-timing-function:steps(1,end); } 55% { opacity:0.9; animation-timing-function:steps(1,end); } 57.5% { opacity:0.15; animation-timing-function:steps(1,end); } 60% { opacity:0.9; animation-timing-function:steps(1,end); } 62.5% { opacity:0.15; animation-timing-function:steps(1,end); } 65% { opacity:0.9; animation-timing-function:steps(1,end); } 67.5% { opacity:0.15; animation-timing-function:steps(1,end); } 70% { opacity:0.9; animation-timing-function:steps(1,end); } 72.5% { opacity:0.15; animation-timing-function:steps(1,end); } 75% { opacity:0.9; animation-timing-function:steps(1,end); } 77.5% { opacity:0.15; animation-timing-function:steps(1,end); } 80% { opacity:0.9; animation-timing-function:steps(1,end); } 82.5% { opacity:0.15; animation-timing-function:steps(1,end); } 85% { opacity:0.9; animation-timing-function:steps(1,end); } 87.5% { opacity:0.15; animation-timing-function:steps(1,end); } 90% { opacity:0.9; animation-timing-function:steps(1,end); } 92.5% { opacity:0.15; animation-timing-function:steps(1,end); } 95% { opacity:0.9; animation-timing-function:steps(1,end); } 97.5% { opacity:0.15; animation-timing-function:steps(1,end); } 100% { opacity:0.9; } }
+@keyframes spectrum-scan { 0% { transform:translateX(-333px); } 11% { transform:translateX(-333px); } 23.5% { transform:translateX(0px); } 100% { transform:translateX(0px); } }
+@keyframes spectral-panel { 0% { opacity:0; } 5.5% { opacity:0; } 10.5% { opacity:1; } 34.25% { opacity:1; } 39.25% { opacity:0; } 100% { opacity:0; } }
+@keyframes atomic-panel { 0% { opacity:0.28; } 10% { opacity:1; } 39.5% { opacity:1; } 46.5% { opacity:0.35; } 52.5% { opacity:0; } 96.75% { opacity:0; } 100% { opacity:0.28; } }
+@keyframes examples { 0% { opacity:0; } 48.25% { opacity:0; } 51.75% { opacity:1; } 96.25% { opacity:1; } 99% { opacity:0; } 100% { opacity:0; } }
+@keyframes multi { 0% { opacity:0; } 61% { opacity:0; } 64.5% { opacity:1; } 96.25% { opacity:1; } 99% { opacity:0; } 100% { opacity:0; } }
+@keyframes training { 0% { opacity:0; } 69.75% { opacity:0; } 73.25% { opacity:1; } 96.25% { opacity:1; } 99% { opacity:0; } 100% { opacity:0; } }
+@keyframes site-ring { 0% { opacity:0.18; } 10% { opacity:0.45; } 34.5% { opacity:0.45; } 38% { opacity:0.95; } 41.5% { opacity:0.38; } 45.5% { opacity:0.95; } 50% { opacity:0.12; } 100% { opacity:0.18; } }
+@media (prefers-reduced-motion: reduce) { .spectra-visible, .prompt {opacity:0} }
 @media (prefers-reduced-motion: no-preference) {
-  .handle { animation:handle 16s linear infinite both; }
-  .prompt { animation:prompt 16s linear infinite both; }
-  .map-sites { animation:map-sites 16s linear infinite both; }
-  .map-sites-visible { animation:map-sites-visible 16s linear infinite both; }
-  .map-sites-cursor { animation:map-sites-cursor 16s linear infinite both; }
-  .find-defects { animation:find-defects 16s linear infinite both; }
-  .find-defects-visible { animation:find-defects-visible 16s linear infinite both; }
-  .find-defects-cursor { animation:find-defects-cursor 16s linear infinite both; }
-  .simulate { animation:simulate 16s linear infinite both; }
-  .simulate-visible { animation:simulate-visible 16s linear infinite both; }
-  .simulate-cursor { animation:simulate-cursor 16s linear infinite both; }
-  .caret { animation:caret 16s linear infinite both; }
-  .network { animation:network 16s linear infinite both; }
-  .bonds { animation:bonds 16s linear infinite both; }
-  .local-site { animation:local-site 16s linear infinite both; }
-  .site-ring { animation:site-ring 16s linear infinite both; }
-  .label { animation:label 16s linear infinite both; }
-  .spectrum-scan { animation:spectrum-scan 16s linear infinite both; }
-  .spectrum { animation:spectrum 16s linear infinite both; }
+  .static-projects {display:none;}
+  .handle { animation:handle 20s linear infinite both; }
+  .prompt { animation:prompt 20s linear infinite both; }
+  .spectra { animation:spectra 20s linear infinite both; }
+  .spectra-visible { animation:spectra-visible 20s linear infinite both; }
+  .spectra-cursor { animation:spectra-cursor 20s linear infinite both; }
+  .compare { animation:compare 20s linear infinite both; }
+  .compare-visible { animation:compare-visible 20s linear infinite both; }
+  .compare-cursor { animation:compare-cursor 20s linear infinite both; }
+  .dataset { animation:dataset 20s linear infinite both; }
+  .dataset-visible { animation:dataset-visible 20s linear infinite both; }
+  .dataset-cursor { animation:dataset-cursor 20s linear infinite both; }
+  .caret { animation:caret 20s linear infinite both; }
+  .spectrum-scan { animation:spectrum-scan 20s linear infinite both; }
+  .spectral-panel { animation:spectral-panel 20s linear infinite both; }
+  .atomic-panel { animation:atomic-panel 20s linear infinite both; }
+  .examples { animation:examples 20s linear infinite both; }
+  .multi { animation:multi 20s linear infinite both; }
+  .training { animation:training 20s linear infinite both; }
+  .site-ring { animation:site-ring 20s linear infinite both; }
 }
 </style>
 <rect width="960" height="272" rx="14" fill="#101f25"/>
 <rect x="550" y="12" width="392" height="242" fill="url(#grid)"/>
 <text x="36" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#a9d9be" clip-path="url(#clip-handle)" textLength="99" lengthAdjust="spacingAndGlyphs">alex-manche</text>
-<g class="prompt"><text x="147" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#f2b972" >$</text></g>
-<g class="map-sites-visible" opacity="1"><text x="168" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#d4e4dc" clip-path="url(#clip-map-sites)" textLength="207" lengthAdjust="spacingAndGlyphs">map atomic environments</text><g class="map-sites-cursor"><rect class="caret" opacity="0" x="169" y="57" width="8" height="2" fill="#e9b673"/></g></g>
-<g class="find-defects-visible" opacity="0"><text x="168" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#d4e4dc" clip-path="url(#clip-find-defects)" textLength="225" lengthAdjust="spacingAndGlyphs">locate electronic defects</text><g class="find-defects-cursor"><rect class="caret" opacity="0" x="169" y="57" width="8" height="2" fill="#e9b673"/></g></g>
-<g class="simulate-visible" opacity="0"><text x="168" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#d4e4dc" clip-path="url(#clip-simulate)" textLength="171" lengthAdjust="spacingAndGlyphs">simulate a spectrum</text><g class="simulate-cursor"><rect class="caret" opacity="0" x="169" y="57" width="8" height="2" fill="#e9b673"/></g></g>
+<g class="prompt" opacity="0"><text x="147" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#f2b972" >$</text></g>
+<g class="spectra-visible" opacity="0"><text x="168" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#d4e4dc" clip-path="url(#clip-spectra)" textLength="117" lengthAdjust="spacingAndGlyphs">doped-spectra</text><g class="spectra-cursor"><rect class="caret" opacity="0" x="169" y="57" width="8" height="2" fill="#e9b673"/></g></g>
+<g class="compare-visible" opacity="0"><text x="168" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#d4e4dc" clip-path="url(#clip-compare)" textLength="243" lengthAdjust="spacingAndGlyphs">compare defect environments</text><g class="compare-cursor"><rect class="caret" opacity="0" x="169" y="57" width="8" height="2" fill="#e9b673"/></g></g>
+<g class="dataset-visible" opacity="0"><text x="168" y="53" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#d4e4dc" clip-path="url(#clip-dataset)" textLength="108" lengthAdjust="spacingAndGlyphs">AIforDefects</text><g class="dataset-cursor"><rect class="caret" opacity="0" x="169" y="57" width="8" height="2" fill="#e9b673"/></g></g>
+<text class="static-projects" x="147" y="53" font-family="DejaVu Sans Mono,monospace" font-size="14" fill="#d4e4dc">/ doped-spectra + AIforDefects</text>
 <text x="32" y="130" font-family="Georgia,DejaVu Serif,serif" font-size="68" fill="#fff4df">Alex Manche</text>
 <text x="36" y="172" font-family="Arial,DejaVu Sans,sans-serif" font-size="25" fill="#c7d9d5">Computational materials chemistry</text>
 <path d="M36 202h40" stroke="#efb76e" stroke-width="2"/>
 <text x="36" y="227" font-family="DejaVu Sans Mono,monospace" fill="#a9c1be" font-size="15">Defects · Electronic structure · Spectroscopy</text>
 <text x="36" y="251" font-family="DejaVu Sans Mono,monospace" fill="#a9c1be" font-size="15">Multi-agents · ML · AI</text>
+<g class="atomic-panel">
 <line class="bonds" x1="580" y1="78" x2="597" y2="130" stroke="#507b78" stroke-width="1.25"/>
 <line class="bonds" x1="580" y1="78" x2="621" y2="96" stroke="#507b78" stroke-width="1.25"/>
 <line class="bonds" x1="580" y1="78" x2="621" y2="38" stroke="#507b78" stroke-width="1.25"/>
@@ -109,9 +113,50 @@
 <circle class="site-ring" opacity=".32" cx="681" cy="99" r="15" fill="none" stroke="#e9b673"/>
 <path class="label" d="M696 99H828" fill="none" stroke="#c29a62" stroke-width="1" stroke-dasharray="2 4"/>
 <text class="label" x="833" y="104" font-family="DejaVu Sans Mono,monospace" font-size="12" fill="#e1bb84">Local site</text>
+</g>
+<g class="spectral-panel">
 <g class="spectrum" clip-path="url(#clip-spectrum-scan)">
 <polygon points="588,212 588,207.00 590,207.00 592,207.00 594,207.00 596,207.00 598,207.00 600,207.00 602,207.00 604,207.00 606,207.00 608,207.00 610,207.00 612,207.00 614,207.00 616,207.00 618,207.00 620,207.00 622,207.00 624,207.00 626,207.00 628,207.00 630,207.00 632,207.00 634,207.00 636,207.00 638,207.00 640,206.99 642,206.97 644,206.92 646,206.78 648,206.47 650,205.85 652,204.76 654,203.10 656,200.92 658,198.52 660,196.41 662,195.17 664,195.17 666,196.41 668,198.52 670,200.92 672,203.10 674,204.74 676,205.79 678,206.34 680,206.48 682,206.30 684,205.79 686,204.84 688,203.34 690,201.16 692,198.23 694,194.64 696,190.62 698,186.61 700,183.12 702,180.64 704,179.42 706,179.32 708,179.81 710,180.24 712,180.31 714,180.44 716,181.57 718,184.50 720,189.15 722,194.54 724,199.43 726,203.01 728,205.14 730,206.10 732,206.10 734,204.95 736,201.86 738,195.63 740,185.45 742,172.08 744,158.58 746,149.42 748,147.91 750,153.99 752,164.23 754,174.14 756,180.75 758,183.55 760,183.67 762,182.73 764,181.98 766,182.11 768,183.34 770,185.57 772,188.53 774,191.84 776,195.15 778,198.19 780,200.77 782,202.80 784,204.31 786,205.35 788,206.02 790,206.41 792,206.55 794,206.45 796,206.00 798,205.02 800,203.24 802,200.36 804,196.17 806,190.70 808,184.37 810,178.03 812,172.78 814,169.67 816,169.34 818,171.76 820,176.26 822,181.75 824,187.10 826,191.47 828,194.45 830,196.05 832,196.52 834,196.26 836,195.62 838,194.91 840,194.34 842,194.02 844,194.04 846,194.40 848,195.08 850,196.03 852,197.19 854,198.45 856,199.74 858,200.95 860,201.93 862,202.49 864,202.41 866,201.55 868,200.06 870,198.45 872,197.48 874,197.72 876,199.19 878,201.36 880,203.51 882,205.15 884,206.16 886,206.67 888,206.89 890,206.97 892,206.99 894,207.00 896,207.00 898,207.00 900,207.00 902,207.00 904,207.00 906,207.00 908,207.00 910,207.00 912,207.00 912,212" fill="#eebb72" opacity=".08"/>
 <polyline points="588,207.00 590,207.00 592,207.00 594,207.00 596,207.00 598,207.00 600,207.00 602,207.00 604,207.00 606,207.00 608,207.00 610,207.00 612,207.00 614,207.00 616,207.00 618,207.00 620,207.00 622,207.00 624,207.00 626,207.00 628,207.00 630,207.00 632,207.00 634,207.00 636,207.00 638,207.00 640,206.99 642,206.97 644,206.92 646,206.78 648,206.47 650,205.85 652,204.76 654,203.10 656,200.92 658,198.52 660,196.41 662,195.17 664,195.17 666,196.41 668,198.52 670,200.92 672,203.10 674,204.74 676,205.79 678,206.34 680,206.48 682,206.30 684,205.79 686,204.84 688,203.34 690,201.16 692,198.23 694,194.64 696,190.62 698,186.61 700,183.12 702,180.64 704,179.42 706,179.32 708,179.81 710,180.24 712,180.31 714,180.44 716,181.57 718,184.50 720,189.15 722,194.54 724,199.43 726,203.01 728,205.14 730,206.10 732,206.10 734,204.95 736,201.86 738,195.63 740,185.45 742,172.08 744,158.58 746,149.42 748,147.91 750,153.99 752,164.23 754,174.14 756,180.75 758,183.55 760,183.67 762,182.73 764,181.98 766,182.11 768,183.34 770,185.57 772,188.53 774,191.84 776,195.15 778,198.19 780,200.77 782,202.80 784,204.31 786,205.35 788,206.02 790,206.41 792,206.55 794,206.45 796,206.00 798,205.02 800,203.24 802,200.36 804,196.17 806,190.70 808,184.37 810,178.03 812,172.78 814,169.67 816,169.34 818,171.76 820,176.26 822,181.75 824,187.10 826,191.47 828,194.45 830,196.05 832,196.52 834,196.26 836,195.62 838,194.91 840,194.34 842,194.02 844,194.04 846,194.40 848,195.08 850,196.03 852,197.19 854,198.45 856,199.74 858,200.95 860,201.93 862,202.49 864,202.41 866,201.55 868,200.06 870,198.45 872,197.48 874,197.72 876,199.19 878,201.36 880,203.51 882,205.15 884,206.16 886,206.67 888,206.89 890,206.97 892,206.99 894,207.00 896,207.00 898,207.00 900,207.00 902,207.00 904,207.00 906,207.00 908,207.00 910,207.00 912,207.00" pathLength="1" fill="none" stroke="#f0bb72" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text x="750" y="239" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#bacdc7">Spectral signature</text>
+<text x="750" y="239" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#bacdc7">Simulated spectral signature</text>
+</g>
+<g class="examples" opacity="0">
+<text x="740" y="49" font-family="DejaVu Sans Mono,monospace" font-size="16" fill="#c8dcd3" text-anchor="middle">Point-defect environments</text>
+<g transform="translate(610 96)">
+<line x1="0" y1="0" x2="-24" y2="-15" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="-24" cy="-15" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="22" y2="-17" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="22" cy="-17" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="24" y2="17" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="24" cy="17" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="-21" y2="18" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="-21" cy="18" r="4.2" fill="url(#teal)"/>
+<circle r="7" fill="#101f25" stroke="#f5c37b" stroke-dasharray="2.5 2.5"/>
+</g><text x="610" y="141" font-family="DejaVu Sans Mono,monospace" font-size="12" fill="#bcd0c9" text-anchor="middle">Vacancy</text>
+<g transform="translate(740 96)">
+<line x1="0" y1="0" x2="-24" y2="-15" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="-24" cy="-15" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="22" y2="-17" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="22" cy="-17" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="24" y2="17" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="24" cy="17" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="-21" y2="18" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="-21" cy="18" r="4.2" fill="url(#teal)"/>
+<circle r="7.3" fill="url(#gold)"/>
+</g><text x="740" y="141" font-family="DejaVu Sans Mono,monospace" font-size="12" fill="#bcd0c9" text-anchor="middle">Substitution</text>
+<g transform="translate(870 96)">
+<line x1="0" y1="0" x2="-24" y2="-15" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="-24" cy="-15" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="22" y2="-17" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="22" cy="-17" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="24" y2="17" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="24" cy="17" r="4.2" fill="url(#teal)"/>
+<line x1="0" y1="0" x2="-21" y2="18" stroke="#71978b" stroke-width="1.5"/>
+<circle cx="-21" cy="18" r="4.2" fill="url(#teal)"/>
+<circle r="6" fill="url(#teal)"/><circle cx="15" cy="1" r="4.7" fill="url(#gold)"/>
+</g><text x="870" y="141" font-family="DejaVu Sans Mono,monospace" font-size="12" fill="#bcd0c9" text-anchor="middle">Interstitial</text>
+</g>
+<g class="multi" opacity="0"><path d="M610 152v8h260v-8m-130 8v11" fill="none" stroke="#739789"/><text x="740" y="195" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#c8dcd3" text-anchor="middle">Calculations at multiple levels of theory</text></g>
+<g class="training" opacity="0"><path d="M740 204v11" stroke="#b8945d"/><text x="740" y="238" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#f0c281" text-anchor="middle">Training data for defect models</text></g>
 </svg>

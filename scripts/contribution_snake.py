@@ -1,6 +1,6 @@
 """Render the profile owner's rolling GitHub contribution calendar as an animated SVG."""
 from collections import deque
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, timedelta
 from html import escape
 import json
 import os
@@ -11,10 +11,10 @@ COLORS = ['#20343b', '#365e58', '#4c8875', '#7bb197', '#b1dfb4']
 LEVELS = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE']
 OUTPUT = Path('assets/contribution-snake.svg')
 QUERY = """
-query($user:String!, $start:DateTime!, $end:DateTime!) {
+query($user:String!) {
   user(login:$user) {
-    contributionsCollection(from:$start, to:$end) {
-      contributionCalendar { weeks { contributionDays { date contributionCount contributionLevel } } }
+    contributionsCollection {
+      contributionCalendar { totalContributions weeks { contributionDays { date contributionCount contributionLevel } } }
     }
   }
 }
@@ -22,23 +22,18 @@ query($user:String!, $start:DateTime!, $end:DateTime!) {
 
 
 def calendar(user):
-    now = datetime.now(timezone.utc)
-    first = now.date() - timedelta(days=364)
     response = subprocess.check_output([
         'gh', 'api', 'graphql', '-f', 'query=' + QUERY, '-f', 'user=' + user,
-        '-f', 'start=' + first.isoformat() + 'T00:00:00Z',
-        '-f', 'end=' + now.isoformat(timespec='seconds'),
     ], text=True)
-    weeks = json.loads(response)['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+    data = json.loads(response)['data']['user']['contributionsCollection']['contributionCalendar']
     days = {}
-    for week in weeks:
+    for week in data['weeks']:
         for day in week['contributionDays']:
             when = date.fromisoformat(day['date'])
-            if first <= when <= now.date():
-                days[when] = (day['contributionCount'], LEVELS.index(day['contributionLevel']))
-    if len(days) != 365:
-        raise ValueError('GitHub returned an incomplete calendar')
-    return days
+            days[when] = (day['contributionCount'], LEVELS.index(day['contributionLevel']))
+    if not days:
+        raise ValueError('GitHub returned an empty calendar')
+    return days, data['totalContributions']
 
 
 def snake_route(active, width):
@@ -74,7 +69,7 @@ def snake_route(active, width):
     return route
 
 
-def render(days, subtitle, unit):
+def render(days, subtitle, unit, total):
     first, last = min(days), max(days)
     sunday = first - timedelta(days=(first.weekday()+1) % 7)
     def slot(day):
@@ -96,7 +91,6 @@ def render(days, subtitle, unit):
     for day in sorted(days):
         streak = streak+1 if days[day][0] else 0
         best = max(streak, best)
-    total = sum(c for c, _ in days.values())
     def label(x,y,text,size,color,anchor='start'):
         return f'<text x="{x:.2f}" y="{y}" text-anchor="{anchor}" font-family="DejaVu Sans Mono,monospace" font-size="{size}" fill="{color}">{escape(text)}</text>'
     css = []
@@ -152,6 +146,7 @@ def render(days, subtitle, unit):
 
 if __name__ == '__main__':
     user = os.environ['GITHUB_REPOSITORY_OWNER']
-    result = render(calendar(user), f'{user} · Contribution calendar', 'contributions')
+    days, total = calendar(user)
+    result = render(days, f'{user} · Contribution calendar', 'contributions', total)
     OUTPUT.parent.mkdir(exist_ok=True)
     OUTPUT.write_text(result, encoding='utf-8')
