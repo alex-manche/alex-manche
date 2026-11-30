@@ -8,8 +8,6 @@
   <a href="https://www.linkedin.com/in/alexismanche-na-ion-battery/"><img src="assets/links/linkedin.svg" height="34" alt="LinkedIn" /></a>
 </p>
 
-I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and build Python tools to study defects and disorder in solids. I’m interested in where electrons localise, how ions move, and what experiments can tell us about the atomic structures responsible.
-
 **Keywords** · Defects · Electronic structure · Spectroscopy · Multi-agents · Machine learning (ML) · Artificial intelligence (AI)
 
 <picture>
@@ -18,6 +16,8 @@ I’m a Research Fellow in the Scanlon Materials Theory Group at the University 
 </picture>
 
 ![A gold snake collecting active days on Alex Manche’s GitHub activity calendar.](assets/contribution-snake.svg)
+
+I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and build Python tools to study defects and disorder in solids. I’m interested in where electrons localise, how ions move, and what experiments can tell us about the atomic structures responsible.
 
 ## What I’m working on
 
