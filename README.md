@@ -17,7 +17,7 @@
 
 ![A gold snake collecting active days on Alex Manche’s GitHub activity calendar.](assets/contribution-snake.svg)
 
-I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and build Python tools to study defects and disorder in solids. I’m interested in where electrons localise, how ions move, and what experiments can tell us about the atomic structures responsible.
+I’m a Research Fellow in the Scanlon Materials Theory Group at the University of Birmingham. I use first-principles calculations and Machine Learning techniques to study defects and disorder in solids. I’m interested in where electrons localise, how ions move, defects and what experiments can tell us about the atomic structures responsible.
 
 ## What I’m working on
 
