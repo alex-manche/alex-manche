@@ -21,7 +21,7 @@ I’m a Research Fellow in the Scanlon Materials Theory Group at the University 
 
 ## What I’m working on
 
-With **doped-spectra**, I compare a pristine crystal with the same crystal containing a defect. Comparing their calculated spectra helps me identify which peaks shift, split or appear when the local bonding changes. For Raman and infrared spectra, I work with [Phonopy-Spectroscopy](https://github.com/alex-manche/Phonopy-Spectroscopy).
+With **doped-spectra**, I compare a pristine crystal with the same crystal containing a defect. Comparing their calculated spectra helps me identify which peaks shift, split or appear when the local bonding changes.
 
 That comparison raises a broader question. If I put the same defect in a different host, which changes in its geometry and electronic structure carry over? In **AIforDefects**, I develop workflows to run point-defect calculations across materials and help curate results from different levels of theory. These datasets are designed to train machine-learning models of defect behaviour.
 
