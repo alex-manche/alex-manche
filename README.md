@@ -25,7 +25,7 @@ With **doped-spectra**, I compare a pristine crystal with the same crystal conta
 
 That comparison raises a broader question. If I put the same defect in a different host, which changes in its geometry and electronic structure carry over? In **AIforDefects**, I develop workflows to run point-defect calculations across materials and help curate results from different levels of theory. These datasets are designed to train machine-learning models of defect behaviour.
 
-- **Disorder in amorphous materials.** In **AmorphGen**, I contribute tools for describing an atom’s coordination shells and averaging calculated X-ray absorption spectra over many local environments. [Code](https://github.com/SMTG-Bham/AmorphGen) · [Preprint](https://arxiv.org/abs/2611.29539)
+- **Disorder in amorphous materials.** In **AmorphGen**, I contribute tools for describing an atom’s coordination shells and averaging calculated X-ray absorption spectra over many local environments. [Code](https://github.com/SMTG-Bham/AmorphGen) · [Preprint](https://arxiv.org/abs/2611.29539) · [Webpage](https://smtg-bham.github.io/AmorphGen/)
 - **Ion and electron motion.** I study how defects change sodium migration in layered oxide cathodes and how lithium motion in niobium oxides couples to the localisation of an electron on a nearby metal site.
 
 ## Selected research
