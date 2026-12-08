@@ -33,6 +33,20 @@ That comparison raises a broader question. If I put the same defect in a differe
 | Research question | Read the work |
 | --- | --- |
 | How can we connect the range of local environments in an amorphous solid to its X-ray absorption spectrum? | [AmorphGen](https://arxiv.org/abs/2611.29539) · Preprint |
+| Why does replacing some of the tungsten with molybdenum raise the capacity of a Wadsley–Roth niobium oxide anode? | [Mo substitution in Wadsley–Roth MoₓW₁₋ₓNb₁₂O₃₃](https://doi.org/10.1039/d6ta05468d) · *J. Mater. Chem. A* |
+| Can boron oxide both stabilise an O3 sodium layered oxide and control which crystal facets its particles expose? | [Boron-directed faceted O3 cathodes](https://doi.org/10.1002/aenm.202505657) · *Adv. Energy Mater.* |
 | What changes in the oxygen redox chemistry of a layered sodium manganese oxide when copper replaces some of the manganese? | [Cu substitution in P3-type sodium manganese oxides](https://research-repository.st-andrews.ac.uk/handle/10023/26201) · *J. Phys. Energy* |
 | Can both iron and the oxalate ion store charge in the same electrode? | [Multielectron redox in K₂Fe(C₂O₄)₂](https://doi.org/10.1021/acs.chemmater.3c00063) · *Chem. Mater.* |
 | What determines whether oxalate participates in redox across a family of cathodes? | [The challenge of polyanion redox in oxalates](https://research-repository.st-andrews.ac.uk/handle/10023/32233) · PhD thesis, St Andrews |
+
+### In review
+
+I contributed the calculations to each of these manuscripts.
+
+| Research question | Manuscript |
+| --- | --- |
+| Where do the excess electrons sit in a barium electride that is stable at room temperature? | A room-temperature-stable barium electride |
+| How does local Li and Ni clustering let about 70% of the lithium move in disordered rock-salt LiNiO₂, without any lithium excess? | Local and long-range structure in disordered rock-salt LiNiO₂ |
+| Why does the Ni oxidation state vary in slabs across single-crystal NMC811 cathodes, and how does oxygen loss affect planar gliding? | Nanoscale oxidation-state variation in single-crystal cathodes |
+| How are lithium diffusion and electron transport coupled in T-Nb₂O₅, and what role do small polarons play? | Ionic and electronic conduction in T-Nb₂O₅ |
+| What causes the broad Raman band that Ag₂Se shows only between 413 and 443 K, around its superionic transition? | Raman spectroscopy of Ag₂Se across the superionic transition |
