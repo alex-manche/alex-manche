@@ -41,8 +41,6 @@ That comparison raises a broader question. If I put the same defect in a differe
 
 ### In review
 
-I contributed the calculations to each of these manuscripts.
-
 | Research question | Manuscript |
 | --- | --- |
 | Where do the excess electrons sit in a barium electride that is stable at room temperature? | A room-temperature-stable barium electride |
